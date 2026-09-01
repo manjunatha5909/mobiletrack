@@ -1,0 +1,90 @@
+:root {
+  --bg-dark: #060913;
+  --bg-surface: #0a0f1d;
+  --bg-card: rgba(14, 21, 37, 0.75);
+  --bg-card-hover: rgba(20, 31, 56, 0.85);
+  --bg-elevated: #111a2e;
+  
+  --primary-cyan: #00f2fe;
+  --primary-cyan-glow: rgba(0, 242, 254, 0.4);
+  --primary-blue: #4facfe;
+  --accent-purple: #7928ca;
+  --accent-purple-glow: rgba(121, 40, 202, 0.4);
+  --accent-magenta: #ff0080;
+  --accent-emerald: #00f5a0;
+  --accent-amber: #ffb703;
+  
+  --text-main: #f3f6fc;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+  
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-cyan: rgba(0, 242, 254, 0.25);
+  --border-glow: rgba(0, 242, 254, 0.6);
+  
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-tech: 'Space Grotesk', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  --shadow-3d-button: 0 6px 0 #0088b3, 0 12px 24px rgba(0, 242, 254, 0.3);
+  --shadow-3d-active: 0 2px 0 #0088b3, 0 4px 10px rgba(0, 242, 254, 0.2);
+  --shadow-card-3d: 0 20px 40px -15px rgba(0, 0, 0, 0.65), 0 0 30px -5px rgba(0, 242, 254, 0.08);
+}
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+  background-color: var(--bg-dark);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  text-align: left;
+}
+
+/* Custom Cyber Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060913;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #14233c;
+  border-radius: 5px;
+  border: 2px solid #060913;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00c3ff;
+  box-shadow: 0 0 10px rgba(0, 242, 254, 0.5);
+}
+
+/* Text Selection */
+::selection {
+  background: rgba(0, 242, 254, 0.3);
+  color: #ffffff;
+}
